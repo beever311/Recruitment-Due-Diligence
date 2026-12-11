@@ -5,7 +5,7 @@ A freely shareable AI research prompt for evaluating recruiters, staffing agenci
 ## Get the prompt
 
 - [Plain-text prompt — v6](Recruitment_Due_Diligence_Master_Prompt_v6.txt)
-- [PDF releases](https://github.com/beever311/Recruitment-Due-Diligence/releases)
+- [PDF — v6](Recruitment_Due_Diligence_Candidate_Protection_v6.pdf) · [Download PDF](https://raw.githubusercontent.com/beever311/Recruitment-Due-Diligence/main/Recruitment_Due_Diligence_Candidate_Protection_v6.pdf)
 
 ## How to use
 
